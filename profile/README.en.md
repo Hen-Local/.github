@@ -4,13 +4,13 @@
 
 Hen Local builds local-first AI tools for live translation, media playback, and meetings. All three projects run speech recognition and translation on your own Mac. Player and Meeting Agent are open source.
 
-## Live Translator · Flagship project
+## Hen Local Translator · Flagship project
 
-Connect a room microphone or use your Mac’s system audio. Live Translator puts the original speech and its translation on screen together and can read the translation aloud. Once the models are downloaded, it works offline. Audiences at GOSIM Paris and GOSIM Shenzhen used it to follow technical talks with bilingual captions.
+Connect a room microphone or use your Mac’s system audio. Hen Local Translator puts the original speech and its translation on screen together and can read the translation aloud. Once the models are downloaded, it works offline. Audiences at GOSIM Paris and GOSIM Shenzhen used it to follow technical talks with bilingual captions.
 
-[**Check out Live Translator →**](https://henlocal.com/en/projects/live-translator/) · [Get the free Mac beta via the survey](https://henlocal.com/en/contact/) · [See conference deployments](https://henlocal.com/en/projects/live-translator/#projects)
+[**Check out Hen Local Translator →**](https://henlocal.com/en/projects/translator/) · [Get the free Mac beta via the survey](https://henlocal.com/en/contact/) · [See conference deployments](https://henlocal.com/en/projects/translator/#projects)
 
-[![A sketch of a microphone feeding a Mac, which translates locally and sends bilingual captions to the conference screen.](https://raw.githubusercontent.com/Hen-Local/website/main/public/workflow/translation-flow-desktop-en.png)](https://henlocal.com/en/projects/live-translator/)
+[![A sketch of a microphone feeding a Mac, which translates locally and sends bilingual captions to the conference screen.](https://raw.githubusercontent.com/Hen-Local/website/main/public/workflow/translation-flow-desktop-en.png)](https://henlocal.com/en/projects/translator/)
 
 | Player | Meeting Agent |
 | --- | --- |

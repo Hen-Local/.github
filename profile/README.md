@@ -4,13 +4,13 @@
 
 很 Local 开发本地优先的 AI 工具。三个项目分别面向现场翻译、影音播放和会议记录，让语音识别与翻译在你自己的 Mac 上运行。播放器和会议助手已开源。
 
-## 实时翻译 · 旗舰项目
+## Hen Local Translator · 旗舰项目
 
-把会场麦克风或 Mac 的系统音频接入实时翻译，观众就能在屏幕上同时看到发言原文和译文，也可以收听译文播报。模型下载后即可离线使用。GOSIM 巴黎站和深圳站的技术演讲都用它展示过双语字幕。
+把会场麦克风或 Mac 的系统音频接入 Hen Local Translator，观众就能在屏幕上同时看到发言原文和译文，也可以收听译文播报。模型下载后即可离线使用。GOSIM 巴黎站和深圳站的技术演讲都用它展示过双语字幕。
 
-[**了解实时翻译 →**](https://henlocal.com/zh/projects/live-translator/) · [填写问卷领取免费 Mac 测试版](https://henlocal.com/zh/contact/) · [查看现场案例](https://henlocal.com/zh/projects/live-translator/#projects)
+[**了解 Hen Local Translator →**](https://henlocal.com/zh/projects/translator/) · [填写问卷领取免费 Mac 测试版](https://henlocal.com/zh/contact/) · [查看现场案例](https://henlocal.com/zh/projects/translator/#projects)
 
-[![手绘流程：声音进入麦克风，Mac 在本机完成翻译，双语字幕出现在会场大屏上。](https://raw.githubusercontent.com/Hen-Local/website/main/public/workflow/translation-flow-desktop-spaced.png)](https://henlocal.com/zh/projects/live-translator/)
+[![手绘流程：声音进入麦克风，Mac 在本机完成翻译，双语字幕出现在会场大屏上。](https://raw.githubusercontent.com/Hen-Local/website/main/public/workflow/translation-flow-desktop-spaced.png)](https://henlocal.com/zh/projects/translator/)
 
 | 播放器 · Player | 会议助手 · Meeting Agent |
 | --- | --- |
